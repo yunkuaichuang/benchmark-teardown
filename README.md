@@ -34,7 +34,7 @@ See [`examples/`](examples/) for a full input → output pair (synthetic, no rea
 Zero dependencies. Python 3.9+. Bring your own API key (any OpenAI-compatible endpoint).
 
 ```bash
-git clone https://github.com/molyaigc/benchmark-teardown.git
+git clone https://github.com/yunkuaichuang/benchmark-teardown.git
 ```
 
 ```bash
@@ -93,8 +93,8 @@ Want this inside a full creator workbench — topics, angles, drafts, and review
 
 ## Related projects
 
-- [titleforge](https://github.com/molyaigc/titleforge) — angle-first headline generator for creators
-- [de-ai-tone](https://github.com/molyaigc/de-ai-tone) — rewrite AI drafts into natural human voice, meaning preserved
+- [titleforge](https://github.com/yunkuaichuang/titleforge) — angle-first headline generator for creators
+- [de-ai-tone](https://github.com/yunkuaichuang/de-ai-tone) — rewrite AI drafts into natural human voice, meaning preserved
 
 ## License / Contributing
 
@@ -120,4 +120,4 @@ python3 cli.py examples/sample-post.txt --mode post
 
 想在完整创作工作台里用——话题、角度、稿件、复盘一条流：[云快创](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=benchmark-teardown)
 
-同系列：[titleforge](https://github.com/molyaigc/titleforge)（角度即标题）、[de-ai-tone](https://github.com/molyaigc/de-ai-tone)（去 AI 味）。
+同系列：[titleforge](https://github.com/yunkuaichuang/titleforge)（角度即标题）、[de-ai-tone](https://github.com/yunkuaichuang/de-ai-tone)（去 AI 味）。
