@@ -98,7 +98,7 @@ Want this inside a full creator workbench — topics, angles, drafts, and review
 
 ## License / Contributing
 
-MIT — see [`LICENSE`](LICENSE). Contributions welcome, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+AGPL-3.0 — see [LICENSE](LICENSE). Contributions welcome, see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ---
 
